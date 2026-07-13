@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Loading...</title>
+</head>
+
+<body>
+
+<script>
+
+const chance = Math.random();
+
+if (chance < 0.99)
+{
+    window.location.href =
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+}
+else
+{
+    document.body.innerHTML = `
+        <h1>Congratulations!</h1>
+        <p>You hit the 1% chance!</p>
+    `;
+}
+
+</script>
+
+</body>
+</html>
