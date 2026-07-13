@@ -9,6 +9,7 @@
 
 <script>
 
+// First random number decides whether to Rickroll.
 const chance = Math.random();
 
 if (chance < 0.99)
@@ -18,9 +19,25 @@ if (chance < 0.99)
 }
 else
 {
+    // List of possible messages
+    const messages = [
+        "Congratulations! You found the 1% ending!",
+        "You escaped the Rickroll... this time.",
+        "Achievement Unlocked: Lucky Duck",
+        "Congratulations! You won absolutely nothing.",
+        "The odds were ever in your favor.",
+        "Error 404: Rick Astley not found.",
+        "You've discovered the secret ending.",
+        "Well... this is awkward."
+    ];
+
+    // Pick one randomly
+    const randomMessage =
+        messages[Math.floor(Math.random() * messages.length)];
+
+    // Display it
     document.body.innerHTML = `
-        <h1>Congratulations!</h1>
-        <p>You hit the 1% chance!</p>
+        <h1>${randomMessage}</h1>
     `;
 }
 
